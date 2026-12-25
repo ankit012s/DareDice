@@ -14,3 +14,5 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# DareDice
+DareDice is a fun multiplayer Ludo game with a unique twist! Players compete to win, but the loser gets a random surprise challenge, like speaking English for 2 minutes, singing a song, or taking a funny photo. Roll the dice, challenge your friends, and enjoy endless fun!
